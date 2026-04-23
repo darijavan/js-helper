@@ -1,9 +1,21 @@
 {
   "name": "js-helper",
   "version": "0.1.0",
-  "description": "<h1 align=\"center\">Welcome to js-helper 👋</h1>\r <h3 align=\"center\">*** Work In Progress ***</h3>\r <p align=\"center\">\r   <a href=\"https://github.com/darijavan/js-helper/commits/master\">\r     <img src=\"https://img.shields.io/github/last-commit/darijavan/js-helper.svg\" target=\"_blank\" />\r   </a>\r   <img alt=\"GitHub code size in bytes\" src=\"https://img.shields.io/github/languages/code-size/darijavan/js-helper\">\r   <a href=\"https://github.com/darijavan/js-helper/issues?q=is%3Apr+is%3Aclosed\">\r     <img alt=\"GitHub closed pull requests\" src=\"https://img.shields.io/github/issues-pr-closed-raw/darijavan/js-helper\"> \r   </a>\r   <a href=\"https://github.com/darijavan/js-helper/pulls\">\r     <img alt=\"GitHub pull requests\" src=\"https://img.shields.io/github/issues-pr/darijavan/js-helper\">\r   </a>\r   <a href=\"https://github.com/darijavan/js-helper/issues\">\r     <img alt=\"GitHub issues\" src=\"https://img.shields.io/github/issues/darijavan/js-helper\">\r   </a>\r   <a href=\"https://github.com/darijavan/js-helper/graphs/contributors\">\r     <img alt=\"GitHub contributors\" src=\"https://img.shields.io/github/contributors/darijavan/js-helper\">\r   </a>\r   <a href=\"https://github.com/darijavan/js-helper/blob/master/LICENSE\">\r     <img alt=\"License: BSD\" src=\"https://img.shields.io/badge/license-GNU-green.svg\" target=\"_blank\" />\r   </a>\r </p>\r Repos for Javascript helpers",
-  "main": "index.js",
-  "scripts": {},
+  "description": "A collection of helper functions for JavaScript.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rimraf dist",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "prebuild": "pnpm run clean",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "release": "semantic-release"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/darijavan/js-helper.git"
@@ -14,5 +26,15 @@
   "bugs": {
     "url": "https://github.com/darijavan/js-helper/issues"
   },
-  "homepage": "https://github.com/darijavan/js-helper#readme"
+  "homepage": "https://github.com/darijavan/js-helper#readme",
+  "packageManager": "pnpm@10.33.1",
+  "devDependencies": {
+    "@semantic-release/commit-analyzer": "^13.0.1",
+    "@semantic-release/github": "^12.0.6",
+    "@semantic-release/release-notes-generator": "^14.1.0",
+    "prettier": "^3.6.2",
+    "rimraf": "^6.1.3",
+    "semantic-release": "^25.0.3",
+    "typescript": "^6.0.3"
+  }
 }
