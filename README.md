@@ -1,12 +1,12 @@
 # js-helper
 
-[![Last commit](https://img.shields.io/github/last-commit/darijavan/js-helper.svg)](https://github.com/darijavan/js-helper/commits/master)
+[![Last commit](https://img.shields.io/github/last-commit/darijavan/js-helper.svg)](https://github.com/darijavan/js-helper/commits/main)
 ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/darijavan/js-helper)
 [![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed-raw/darijavan/js-helper)](https://github.com/darijavan/js-helper/issues?q=is%3Apr+is%3Aclosed)
 [![GitHub pull requests](https://img.shields.io/github/issues-pr/darijavan/js-helper)](https://github.com/darijavan/js-helper/pulls)
 [![GitHub issues](https://img.shields.io/github/issues/darijavan/js-helper)](https://github.com/darijavan/js-helper/issues)
 [![GitHub contributors](https://img.shields.io/github/contributors/darijavan/js-helper)](https://github.com/darijavan/js-helper/graphs/contributors)
-[![License: GNU](https://img.shields.io/badge/license-GNU-green.svg)](https://github.com/darijavan/js-helper/blob/master/LICENSE)
+[![License: GNU](https://img.shields.io/badge/license-GNU-green.svg)](https://github.com/darijavan/js-helper/blob/main/LICENSE)
 
 Small helper utilities that extend native `Number` and `String` prototypes.
 
@@ -40,5 +40,5 @@ pnpm run build
 This repository uses semantic-release through GitHub Actions.
 
 - Push commits using Conventional Commits style.
-- Merges to `master` or `main` trigger release automation.
+- Merges to `main` trigger release automation.
 - semantic-release creates GitHub releases and changelogs from commit history.
