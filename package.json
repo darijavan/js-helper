@@ -1,6 +1,6 @@
 {
   "name": "js-helper",
-  "version": "0.0.0-development",
+  "version": "0.1.0",
   "description": "A collection of helper functions for JavaScript.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
